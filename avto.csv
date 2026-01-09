@@ -1,0 +1,33 @@
+model,masa,kml
+Mazda RX4,1188,8.93
+Mazda RX4 Wag,1304,8.93
+Datsun 710,1052,9.69
+Hornet 4 Drive,1458,9.1
+Hornet Sportabout,1560,7.95
+Valiant,1569,7.7
+Duster 360,1619,6.08
+Merc 240D,1447,10.37
+Merc 230,1429,9.69
+Merc 280,1560,8.16
+Merc 280C,1560,7.57
+Merc 450SE,1846,6.97
+Merc 450SL,1692,7.35
+Merc 450SLC,1715,6.46
+Cadillac Fleetwood,2381,4.42
+Lincoln Continental,2460,4.42
+Chrysler Imperial,2424,6.25
+Fiat 128,998,13.77
+Honda Civic,733,12.92
+Toyota Corolla,832,14.41
+Toyota Corona,1118,9.14
+Dodge Challenger,1597,6.59
+AMC Javelin,1558,6.46
+Camaro Z28,1742,5.65
+Pontiac Firebird,1744,8.16
+Fiat X1-9,878,11.61
+Porsche 914-2,971,11.05
+Lotus Europa,686,12.92
+Ford Pantera L,1438,6.72
+Ferrari Dino,1256,8.38
+Maserati Bora,1619,6.38
+Volvo 142E,1261,9.1

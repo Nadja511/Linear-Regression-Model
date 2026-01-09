@@ -1,0 +1,31 @@
+---
+title: "Linearna regresija"
+author: "Kristina Veljković"
+header-includes:
+- \usepackage[utf8]{inputenc}
+output:
+  pdf_document: default
+  html_document: default
+  word_document: default
+---
+
+
+# Poraba goriva
+
+## 1. Opis podatkov
+
+Zbrali smo vzorec mase in porabe goriva 32 avtomobilov razlicnih znamk. Podatke 
+smo zapisali v dokument, ki ima tri stolpce:
+\begin{enumerate}
+\item $model$ je nominalna spremenljivka, katere vrednosti so nazivi modela 
+avtomobila.
+\item $masa$ je numerična zvezna spremenljivka, ki predstavlja maso avtomobilov, 
+merjeno v kilogramih.
+\item $kml$ je numericna zvezna spremenljivka, ki predstavlja porabo goriva 
+avtomobila, merjeno v številu prevozenih kilometrov na liter goriva (na dve 
+decimalki).
+\end{enumerate}
+Baza podatkov se imenuje \emph{avto.csv}. Najprej bomo prebrali podatke v R, in 
+zatem pogledali strukturo podatkov
+
+
